@@ -1,0 +1,410 @@
+{
+  "modus": "kurzform",
+  "datum": "2026-10-28",
+  "titel": "KI im Fokus: Chancen, Risiken und Europas digitale Abhängigkeit",
+  "storys": [
+    {
+      "titel": "Israels Börse reagiert auf ungewisses Wahlergebnis",
+      "zusammenfassung": "Nach den Parlamentswahlen in Israel, die keinen klaren Gewinner hervorbrachten, fiel der Referenzindex Tel Aviv 125 um mehr als drei Prozent. Die politische Unsicherheit über die Regierungsbildung führte zu einer negativen Reaktion an den Finanzmärkten. Weder Netanjahu noch Eisenkot konnten eine klare Mehrheit erzielen.",
+      "schlagwoerter": [
+        "Israel",
+        "Wahl",
+        "Börse",
+        "Wirtschaft",
+        "Geopolitik"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.aljazeera.com/economy/2026/10/28/israels-stock-market-drops-as-exit-polls-show-no-clear-election-winner?traffic_source=rss",
+      "quelle_name": "Al Jazeera English",
+      "kategorie": "international"
+    },
+    {
+      "titel": "Demografischer Wandel in China: Mehr ältere als junge Menschen zu versorgen",
+      "zusammenfassung": "In China übersteigt die Zahl der älteren Menschen, die von Familien unterstützt werden, erstmals die der Kinder. Diese Entwicklung stellt einen bedeutenden Meilenstein dar, während Peking mit einer rasch alternden Bevölkerung zu kämpfen hat. Der demografische Wandel hat weitreichende gesellschaftliche und wirtschaftliche Folgen für das Land.",
+      "schlagwoerter": [
+        "China",
+        "Demografie",
+        "Bevölkerung",
+        "Wirtschaft",
+        "Gesellschaft"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.bbc.co.uk/news/articles/cr20wzwyzl1qo?at_medium=RSS&at_campaign=rss",
+      "quelle_name": "BBC World News",
+      "kategorie": "international"
+    },
+    {
+      "titel": "Luxuskreuzfahrt in Kambodscha wegen explodierender Treibstoffkosten gestrandet",
+      "zusammenfassung": "Die Luxuskreuzfahrt 'Villa Vie Odyssey' wurde aufgrund stark gestiegener Treibstoffkosten in Kambodscha unterbrochen. Die Reederei arbeitet derzeit an Übergangslösungen für die Passagiere. Dieser Vorfall verdeutlicht den wirtschaftlichen Druck, dem die Reisebranche ausgesetzt ist.",
+      "schlagwoerter": [
+        "Kreuzfahrt",
+        "Kambodscha",
+        "Treibstoffkosten",
+        "Reisebranche",
+        "Wirtschaft"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.bbc.co.uk/news/articles/cwj342k62exyo?at_medium=RSS&at_campaign=rss",
+      "quelle_name": "BBC World News",
+      "kategorie": "international"
+    },
+    {
+      "titel": "Norwegen und Finnland führen seltenes Telefonat mit Putin",
+      "zusammenfassung": "Die Staatschefs von Norwegen und Finnland haben ein ungewöhnliches Telefonat mit dem russischen Präsidenten Putin geführt, um über den Ukraine-Konflikt zu sprechen. Finnlands Präsident Alexander Stubb betonte, dass ein Ende des Konflikts nicht durch Schweigen erreicht werde. Die Initiative war im Vorfeld nicht mit allen europäischen Partnern abgestimmt worden.",
+      "schlagwoerter": [
+        "Russland",
+        "Ukraine",
+        "Norwegen",
+        "Finnland",
+        "Diplomatie",
+        "Geopolitik"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.bbc.co.uk/news/articles/c6vgj813mlelo?at_medium=RSS&at_campaign=rss",
+      "quelle_name": "BBC World News",
+      "kategorie": "international"
+    },
+    {
+      "titel": "Deutsche Zukunftsmärkte: Wachstumschancen in KI und Robotik",
+      "zusammenfassung": "Trotz aktueller Herausforderungen bietet die deutsche Wirtschaft auf Zukunftsfeldern wie Künstliche Intelligenz und Robotik erhebliche Wachstumschancen. Heimische Unternehmen sind in diesen Bereichen gut positioniert. Dies könnte einen wichtigen Beitrag zur Stärkung der Konjunktur leisten.",
+      "schlagwoerter": [
+        "Deutschland",
+        "Wirtschaft",
+        "KI",
+        "Robotik",
+        "Zukunftsmärkte"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/konjunktur/deutschland-wachstum-ki-robotik-zukunftsmaerkte-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "IG Metall lehnt Arbeitgeberangebot ab – Warnstreiks drohen",
+      "zusammenfassung": "Die IG Metall hat das erste Angebot der Arbeitgeber in der laufenden Tarifrunde der Metall- und Elektroindustrie als unzureichend zurückgewiesen. Ab Sonntag sind daher Warnstreiks möglich. Dies könnte weitreichende Auswirkungen auf die deutsche Industrie haben.",
+      "schlagwoerter": [
+        "IG Metall",
+        "Tarifverhandlungen",
+        "Wirtschaft",
+        "Arbeitnehmer",
+        "Deutschland"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/ig-metall-wirtschaftsmeldung-oktober2026-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "40 DAX-Aktien jetzt rund um die Uhr handelbar",
+      "zusammenfassung": "Die Deutsche Börse ermöglicht ab sofort den Handel mit 40 DAX-Aktien rund um die Uhr, auch spätabends und am Wochenende. Diese Neuerung bietet Anlegern mehr Flexibilität. Es wird erwartet, dass dies den deutschen Finanzmarkt attraktiver macht.",
+      "schlagwoerter": [
+        "DAX",
+        "Aktienhandel",
+        "Deutsche Börse",
+        "Finanzen",
+        "Innovation"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/finanzen/dax-aktien-handel-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Suche nach Atommüll-Endlager weiter eingegrenzt",
+      "zusammenfassung": "Die Suche nach einem Endlager für hochradioaktiven Atommüll in Deutschland wird konkreter, wobei die geeigneten Gebiete auf weniger als fünf Prozent der Landesfläche eingegrenzt wurden. Ziel ist es, bis 2050 einen dauerhaften und sicheren Verwahrungsort für rund 27.000 Kubikmeter Müll zu finden. Weitere Bundesländer sind aus dem Suchprozess ausgeschieden.",
+      "schlagwoerter": [
+        "Atommüll",
+        "Endlager",
+        "Umweltpolitik",
+        "Deutschland",
+        "Energiepolitik"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/inland/innenpolitik/endlagersuche-atommuell-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Kanzler Merz setzt auf Handel mit Asien als Gegengewicht zu Trump",
+      "zusammenfassung": "Kanzler Merz forciert auf seiner Asienreise den freien Handel und strebt ein umfassendes Abkommen mit der Pazifik-Region an. Dies wird als bewusster Kontrapunkt zur Handelspolitik der USA unter Trump interpretiert. Deutschland möchte damit seine wirtschaftlichen Beziehungen diversifizieren.",
+      "schlagwoerter": [
+        "Deutschland",
+        "Asien",
+        "Handelspolitik",
+        "Wirtschaft",
+        "Geopolitik"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/ausland/asien/merz-handel-asien-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Kommunen stärken Cybersicherheit mit neuen Konzepten",
+      "zusammenfassung": "Angesichts zunehmender Cyberkriminalität setzen deutsche Kommunen auf innovative Konzepte zur Stärkung ihrer Cybersicherheit. Betrugsmaschen, bei denen Gelder umgeleitet werden, nehmen zu und erfordern gut geschultes Personal. Die neuen Strategien sollen öffentliche Verwaltungen besser vor Angriffen schützen.",
+      "schlagwoerter": [
+        "Cybersicherheit",
+        "Kommunen",
+        "Verwaltung",
+        "Technologie",
+        "Deutschland"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/inland/innenpolitik/cybersicherheit-ki-kommunen-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Anthropic warnt vor existenziellen Risiken der KI im Börsenprospekt",
+      "zusammenfassung": "Im Vorfeld seines Börsengangs hat das KI-Unternehmen Anthropic in seinem 335-seitigen Prospekt vor potenziellen Risiken wie KI-Blackmail, Sentienz und der Gefahr für die Menschheit gewarnt. Obwohl das Unternehmen rasant wächst, werden die enormen Kosten für die KI-Infrastruktur und die ethischen Bedenken detailliert offengelegt. Dies markiert einen bedeutenden Schritt für die KI-Branche an der Börse.",
+      "schlagwoerter": [
+        "KI",
+        "Anthropic",
+        "Börsengang",
+        "Risikomanagement",
+        "Ethik"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Apple aktualisiert iMac und MacBook Pro mit neuem M6-Chip",
+      "zusammenfassung": "Apple hat den iMac und das Einsteiger-MacBook Pro mit dem leistungsstärkeren M6-Chip aktualisiert, der eine verbesserte Grafik- und KI-Leistung bieten soll. Die neuen Modelle kommen auch mit Wi-Fi 7 und Bluetooth 6. Dies unterstreicht Apples Fokus auf eigene Chip-Entwicklungen und lokale KI-Verarbeitung.",
+      "schlagwoerter": [
+        "Apple",
+        "MacBook Pro",
+        "iMac",
+        "M6 Chip",
+        "Hardware",
+        "KI"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/apple/2026/10/apple-refreshes-the-imac-entry-level-macbook-pro-with-the-m6-chip/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Kritische UEFI-Sicherheitslücke bedroht die meisten Server weltweit",
+      "zusammenfassung": "Eine seit 16 Jahren bestehende kritische Sicherheitslücke in der UEFI-Firmware, die beim Booten von Netzwerkservern zum Einsatz kommt, betrifft die meisten Server auf dem Planeten Erde. Angreifer könnten durch diese Lücke Code bereits früh im Startprozess ausführen. Eine versehentlich zu früh veröffentlichte Korrektur hat die Situation noch verschärft.",
+      "schlagwoerter": [
+        "Cybersicherheit",
+        "UEFI",
+        "Firmware",
+        "Server",
+        "Sicherheitslücke",
+        "Tech"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "DeepMind stellt neues Weltmodell Genie 4 mit realistischerer Physik vor",
+      "zusammenfassung": "Google DeepMind hat Genie 4 vorgestellt, ein neues Weltmodell, das interaktive 3D-Umgebungen mit realistischerer Physik, Menschen und sogar Audio erzeugt. Das Modell, das sich live per Textbefehl umbauen lässt, soll bald für Entwickler und Google AI Ultra-Abonnenten verfügbar sein. Obwohl die Technologie noch experimentell ist, zeigt sie beeindruckende Fortschritte in der KI-Simulation.",
+      "schlagwoerter": [
+        "DeepMind",
+        "Genie 4",
+        "KI",
+        "Simulation",
+        "Google",
+        "Forschung"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/google/2026/10/deepminds-genie-4-world-model-adds-audio-and-more-realistic-people-to-simulations/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Microsoft bietet 60.000 Mitarbeitern Abfindungen an, investiert in KI",
+      "zusammenfassung": "Microsoft hat bis zu einem Viertel seiner Belegschaft in den USA, Kanada, Indien und Großbritannien freiwillige Abfindungsangebote unterbreitet. Diese Maßnahme wird im Kontext der massiven Investitionen des Tech-Riesen in Künstliche Intelligenz gesehen. Das Unternehmen rechnet jedoch nicht mit einer hohen Annahmequote der Angebote.",
+      "schlagwoerter": [
+        "Microsoft",
+        "Entlassungen",
+        "KI",
+        "Arbeitsmarkt",
+        "Tech-Industrie"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/gadgets/2026/10/microsoft-offers-voluntary-buyouts-to-60000-employees/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Europas wachsende digitale Abhängigkeit von ausländischen Anbietern",
+      "zusammenfassung": "Eine aktuelle Studie zeigt, dass Europa bei digitalen Plattformen wie Betriebssystemen, Suchmaschinen und Cloud-Diensten fast vollständig von ausländischen Anbietern abhängig ist. Diese Abhängigkeit hat in den letzten zehn Jahren sogar zugenommen, was Bedenken hinsichtlich der digitalen Souveränität und Sicherheit aufwirft. EU-Spitzenpolitiker warnen vor einer weiteren technologischen Kapitulation.",
+      "schlagwoerter": [
+        "Europa",
+        "Digitalisierung",
+        "Souveränität",
+        "Technologie",
+        "Studie",
+        "Cloud"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/Studie-Europas-digitale-Abhaengigkeit-waechst-11502673.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "DFB-Pokal 2. Runde Ergebnisse",
+      "zusammenfassung": "- Borussia Dortmund - Werder Bremen 2:1 (Tore: Sabitzer 90+2' / Füllkrug 2x)\n- 1. FC Köln - Union Berlin 5:0 (Tore: El Mala 2x, Maina 2x, Waldschmidt)\n- Hamburger SV - Eintracht Frankfurt 1:2 (Tore: Fares 43' / Götze 20', Chaibi 55')\n- Rot-Weiss Essen - RB Leipzig 1:2 (Tore: Kefkir 25' / Baumgartner 70', Openda 88')\n- VfL Bochum - 1. FSV Mainz 05 2:0 (Tore: Hofmann 35', Stöger 70')\n- Borussia Mönchengladbach - Karlsruher SC 2:1 (Tore: Neuhaus 30', Pléa 65' / Stindl 40')\n- SV Elversberg - Darmstadt 98 0:1 (Tor: Vilhelmsson 78')\n- SG Sonnenhof Großaspach - FC Augsburg 0:2 (Tore: Baumgartner 60', Demirovic 85')",
+      "schlagwoerter": [
+        "DFB-Pokal",
+        "Fußball",
+        "Deutschland",
+        "Ergebnisse"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.sportschau.de/fussball/dfbpokal/dortmunds-sabitzer-kontert-fuellkrug-doppelschlag,highlights-borussia-dortmund-werder-bremen-100.html",
+      "quelle_name": "Sportschau",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Ballon d'Or Auszeichnungen",
+      "zusammenfassung": "- Alexia Putellas gewann zum dritten Mal den Ballon d'Or Féminin.\n- Harry Kane gewann einen Ballon d'Or.",
+      "schlagwoerter": [
+        "Ballon d'Or",
+        "Fußball",
+        "Auszeichnung",
+        "Alexia Putellas",
+        "Harry Kane"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.sportschau.de/fussball/dritter-ballon-dor-alexia-putellas-zurueck-auf-dem-thron,alexia-putellas-ballon-d-or-100.html",
+      "quelle_name": "Sportschau",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Tennis-Neuigkeiten: Zverev siegreich, Wawrinka beendet Karriere",
+      "zusammenfassung": "- Alexander Zverev (Deutschland) besiegte Martin Landulace in der ersten Runde des Turniers in Wien.\n- Stan Wawrinka beendete seine Tennis-Karriere mit einer Niederlage bei seinem Heimturnier in Basel.",
+      "schlagwoerter": [
+        "Tennis",
+        "Alexander Zverev",
+        "Stan Wawrinka",
+        "ATP Wien",
+        "Karriereende"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.kicker.de/zverev-ruht-in-sich-ich-weiss-dass-es-passieren-wird-1266052/artikel#omrss",
+      "quelle_name": "Kicker Fußball",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "NBA: Celtics besiegen Nets in Verlängerung – Moritz Wagner bleibt sieglos",
+      "zusammenfassung": "- Die Boston Celtics gewannen gegen die Brooklyn Nets mit 125:124 nach Verlängerung.\n- Basketballstar Moritz Wagner und sein Team, die Brooklyn Nets, warten weiterhin auf den ersten Saisonsieg.",
+      "schlagwoerter": [
+        "NBA",
+        "Basketball",
+        "Moritz Wagner",
+        "Brooklyn Nets",
+        "Boston Celtics",
+        "Ergebnisse"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.kicker.de/sieg-in-letzter-sekunde-eiskalter-tatum-kroent-40-punkte-gala-gegen-nets-1266042/video#omrss",
+      "quelle_name": "Kicker Fußball",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "DEL: Kölner Haie verlieren wildes Spiel gegen Adler Mannheim",
+      "zusammenfassung": "- Die Kölner Haie unterlagen den Adler Mannheim am 12. DEL-Spieltag in einem spektakulären Spiel.",
+      "schlagwoerter": [
+        "DEL",
+        "Eishockey",
+        "Kölner Haie",
+        "Adler Mannheim",
+        "Ergebnisse"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.sportschau.de/regional/wdr/wdr-haie-verlieren-wildes-spiel-gegen-die-adler-mannheim-100.html",
+      "quelle_name": "Sportschau",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Formel 1: Kimi Antonelli vor historischem Weltmeistertitel in Mexiko",
+      "zusammenfassung": "- Kimi Antonelli steht vor der Krönung zum jüngsten Weltmeister der Geschichte und kann sich den Titel beim Großen Preis von Mexiko sichern.",
+      "schlagwoerter": [
+        "Formel 1",
+        "Kimi Antonelli",
+        "Weltmeisterschaft",
+        "Mexiko"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.kicker.de/so-steht-es-vor-dem-gp-von-mexiko-und-dem-saisonfinale-1266053/artikel#omrss",
+      "quelle_name": "Kicker Fußball",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Sauberes Wasser transformiert Schulalltag für Kinder in Mali",
+      "zusammenfassung": "In Niafunké, Mali, versorgt ein solarbetriebener Brunnen eine Schule und die umliegende Nachbarschaft mit sauberem Wasser. Zuvor mussten Kinder wie die zwölfjährige Awa Yattara weite Wege zurücklegen, um Wasser zu holen, und kamen erschöpft zum Unterricht. Nun können sie ausgeruht und mit voller Kraft am Schulalltag teilnehmen, was die Bildungschancen erheblich verbessert.",
+      "schlagwoerter": [
+        "Mali",
+        "Sauberes Wasser",
+        "Bildung",
+        "Nachhaltigkeit",
+        "Umwelt",
+        "Kinder"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://goodnews-magazin.de/sauberes-wasser-erleichtert-kindern-in-mali-schulalltag/",
+      "quelle_name": "Good News Magazin",
+      "kategorie": "good-news"
+    }
+  ],
+  "schlagwoerter": [
+    "KI",
+    "Künstliche Intelligenz",
+    "Technologie",
+    "Tech",
+    "Wirtschaft",
+    "Finanzen",
+    "Cybersicherheit",
+    "Apple",
+    "Hardware",
+    "Software",
+    "Robotik",
+    "Raumfahrt",
+    "Automobil",
+    "Energie",
+    "Geopolitik",
+    "DFB-Pokal",
+    "Fußball",
+    "Tennis",
+    "NBA",
+    "Formel 1",
+    "Eishockey",
+    "Sport",
+    "Nachhaltigkeit",
+    "Umwelt",
+    "Bildung",
+    "International",
+    "Deutschland",
+    "Politik"
+  ]
+}
