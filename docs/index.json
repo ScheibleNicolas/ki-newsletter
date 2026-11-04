@@ -1,5 +1,22 @@
 [
   {
+    "datum": "2026-11-04",
+    "titel": "Europa im Cyber-Angriff; Russland plant unterirdische Rechenzentren; KI im Spannungsfeld von Chance und Risiko",
+    "modus": "kurzform",
+    "schlagwoerter": [
+      "KI",
+      "Tech",
+      "Wirtschaft",
+      "Sport",
+      "Cybersecurity",
+      "Politik",
+      "Digitalisierung",
+      "Nachhaltigkeit"
+    ],
+    "audio_pfad": "audio/2026-11-04.mp3",
+    "html_pfad": "ausgaben/2026-11-04.html"
+  },
+  {
     "datum": "2026-10-31",
     "titel": "KI-Risiken und Rekord-Hacks: Tech-Welt im Sicherheits-Dilemma",
     "modus": "deep-dive",

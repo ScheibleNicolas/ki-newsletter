@@ -1,0 +1,351 @@
+{
+  "modus": "kurzform",
+  "datum": "2026-11-04",
+  "titel": "Europa im Cyber-Angriff; Russland plant unterirdische Rechenzentren; KI im Spannungsfeld von Chance und Risiko",
+  "storys": [
+    {
+      "titel": "Demokraten erringen Mehrheit bei US-Midterms und feiern historische Siege",
+      "zusammenfassung": "Bei den US-Zwischenwahlen haben die Demokraten die Kontrolle über beide Kammern des Kongresses erlangt, was eine bedeutende politische Verschiebung darstellt. Diese Wahl brachte auch historische Premieren, darunter den ersten muslimischen Senator und die erste schwarze Gouverneurin in den USA hervor. Präsident Trump gratulierte den Demokraten, räumte jedoch ein, dass der Konflikt im Iran zu den republikanischen Verlusten beigetragen habe.",
+      "schlagwoerter": [
+        "US-Politik",
+        "Midterms",
+        "Demokraten",
+        "Wahlergebnisse",
+        "Trump"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": true,
+      "quelle_url": "https://www.aljazeera.com/news/2026/11/4/democrats-win-control-of-house-and-senate-key-us-midterms-takeaways?traffic_source=rss",
+      "quelle_name": "Al Jazeera English",
+      "kategorie": "breaking-news"
+    },
+    {
+      "titel": "Cyberangriffe legen Kühlsysteme in europäischen Supermärkten lahm",
+      "zusammenfassung": "Eine Welle von Cyberangriffen hat Kühlanlagen in Supermärkten in sieben europäischen Ländern, darunter auch Deutschland, manipuliert und zu massiven Lebensmittelverlusten geführt. Die Vorfälle, bei denen Kühl- und Gefriertruhen sabotiert wurden, zeigen erhebliche Sicherheitslücken in vernetzten Infrastrukturen auf. Ähnliche Angriffe betrafen auch Luftalarm-Apps in der Ukraine und Russland.",
+      "schlagwoerter": [
+        "Cyberangriff",
+        "Supermärkte",
+        "Kühlsysteme",
+        "IT-Sicherheit",
+        "Europa"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.bbc.co.uk/news/videos/cmwyvrgk9p0ro?at_medium=RSS&at_campaign=rss",
+      "quelle_name": "BBC World News",
+      "kategorie": "international"
+    },
+    {
+      "titel": "Spaniens Verkehrsminister tritt nach tödlichen Zugunglücken zurück",
+      "zusammenfassung": "Spaniens Verkehrsminister ist wenige Tage nach einem tödlichen Zugunglück mit mindestens 69 Toten zurückgetreten, das bereits der zweite schwere Bahnunfall in diesem Jahr war. Die Regierung hat daraufhin neue Maßnahmen zur Verbesserung der Eisenbahnsicherheit beschlossen. Der Rücktritt unterstreicht die politische Verantwortung angesichts der Vorfälle.",
+      "schlagwoerter": [
+        "Spanien",
+        "Zugunglück",
+        "Rücktritt",
+        "Verkehrssicherheit",
+        "Regierung"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.bbc.co.uk/news/articles/c6wydqd4yxdyo?at_medium=RSS&at_campaign=rss",
+      "quelle_name": "BBC World News",
+      "kategorie": "international"
+    },
+    {
+      "titel": "Russland plant unterirdische Datenzentren nach Drohnenangriffen",
+      "zusammenfassung": "Angesichts ukrainischer Drohnenangriffe auf russische Rechenzentren erwägt Russland den Bau von unterirdischen Anlagen zum Schutz seiner digitalen Infrastruktur. Gleichzeitig hat Präsident Putin russischen Firmen erlaubt, ausländische Datenzentren zu nutzen. Diese Maßnahmen verdeutlichen die Verwundbarkeit der digitalen Infrastruktur in Kriegszeiten und Russlands Suche nach Alternativen.",
+      "schlagwoerter": [
+        "Russland",
+        "Ukraine",
+        "Cyberkrieg",
+        "Datenzentren",
+        "Infrastruktur"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Inflation im Euroraum steigt auf 4,0 Prozent",
+      "zusammenfassung": "Die Teuerungsrate in der Eurozone ist im Oktober auf 4,0 Prozent gestiegen und erreicht damit den höchsten Wert seit September 2023. Verantwortlich für diese Entwicklung sind insbesondere die weiterhin hohen Energiepreise. Diese Inflation beeinflusst die Wirtschaftsaussichten und die Kaufkraft in Deutschland und Europa maßgeblich.",
+      "schlagwoerter": [
+        "Inflation",
+        "Euroraum",
+        "Wirtschaft",
+        "Energiepreise",
+        "Deutschland"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-oktober-102.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "BMW-Gewinn bricht ein und Umbaukosten fressen Jahresmarge auf",
+      "zusammenfassung": "Der Automobilhersteller BMW verzeichnete im dritten Quartal einen deutlichen Gewinneinbruch, hauptsächlich verursacht durch die anhaltende Absatzkrise in China. Zusätzlich belasten hohe Abfindungen und das vorgezogene Ende älterer Modelle die Bilanz, wodurch die Margenprognose für 2026 auf annähernd null gesenkt werden musste.",
+      "schlagwoerter": [
+        "BMW",
+        "Automobilindustrie",
+        "Gewinn",
+        "China",
+        "Wirtschaft"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/unternehmen/bmw-gewinnwarnung-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "EU genehmigt MediaMarktSaturn-Übernahme durch JD.com mit Auflagen",
+      "zusammenfassung": "Der chinesische Tech-Riese JD.com darf Europas größten Elektronikfachhändler MediaMarktSaturn übernehmen, nachdem die EU-Kommission ihre Zustimmung erteilt hat. Die Genehmigung ist jedoch an bestimmte Auflagen geknüpft, um Wettbewerbsverzerrungen zu vermeiden. Diese Transaktion könnte die Landschaft des Elektronikhandels in Europa maßgeblich verändern.",
+      "schlagwoerter": [
+        "MediaMarktSaturn",
+        "JD.com",
+        "Übernahme",
+        "EU-Kommission",
+        "Handel"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-mediamarkt-saturn-jd-genehmigung-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Bundesnetzagentur fördert Bau elf neuer Gaskraftwerke",
+      "zusammenfassung": "Die Bundesnetzagentur hat erstmals Förderungen für den Bau von elf neuen Gas-Reservekraftwerken vergeben, um die Energiesicherheit in Deutschland zu stärken. Die meisten dieser Projekte sind in Brandenburg, Nordrhein-Westfalen und Sachsen geplant. Diese Initiative soll die Stabilität der Energieversorgung in Zeiten des Umbaus sichern.",
+      "schlagwoerter": [
+        "Gaskraftwerke",
+        "Bundesnetzagentur",
+        "Energiepolitik",
+        "Energiesicherheit",
+        "Deutschland"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/energie/bundesnetzagentur-gaskraftwerke-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Airlines streichen Flüge: Deutsche Luftfahrt verliert Anschluss",
+      "zusammenfassung": "Fluggesellschaften beklagen in Deutschland zu hohe Steuern und Abgaben und haben deshalb etliche Verbindungen gestrichen. Es wird befürchtet, dass die deutsche Luftfahrt dadurch den Anschluss an internationale Standards verlieren könnte. Diese Entwicklung wirkt sich negativ auf den Wirtschaftsstandort Deutschland aus.",
+      "schlagwoerter": [
+        "Luftfahrt",
+        "Fluggesellschaften",
+        "Wirtschaftsstandort",
+        "Deutschland",
+        "Steuern"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/luftfahrt-lufthansa-wirtschaftsstandort-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Renten könnten 2027 um 4,1 Prozent steigen",
+      "zusammenfassung": "Rentnerinnen und Rentner in Deutschland können sich auf eine spürbare Erhöhung ihrer Bezüge einstellen, da der Rentenversicherungsbericht der Bundesregierung im kommenden Jahr eine Steigerung von mehr als vier Prozent prognostiziert. Dies wäre eine deutliche Anpassung, um die Kaufkraft der Rentner zu stützen. Die genaue Finanzierung bleibt jedoch abzuwarten.",
+      "schlagwoerter": [
+        "Rente",
+        "Rentenerhöhung",
+        "Sozialpolitik",
+        "Deutschland",
+        "Wirtschaft"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/inland/innenpolitik/rentenerhoehung-entwurf-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "EuGH-Gutachten: KI-Chatbots können Urheberrecht verletzen",
+      "zusammenfassung": "Ein Gutachten des Europäischen Gerichtshofs (EuGH) deutet darauf hin, dass KI-Chatbots unter bestimmten Umständen die Urheberrechte von Presseverlagen verletzen könnten. Diese Einschätzung ist im Kontext von Klagen gegen die Nutzung von Inhalten durch generative KI-Modelle von großer Bedeutung und könnte wegweisend für die Regulierung der KI-Branche sein.",
+      "schlagwoerter": [
+        "KI",
+        "Urheberrecht",
+        "Chatbots",
+        "EuGH",
+        "Recht"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/EuGH-Gutachten-KI-Chatbots-koennen-Urheberrecht-verletzen-11510768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Google verknüpft Internetsuche für Schulen mit Nutzung von KI-Tools",
+      "zusammenfassung": "Google hat klargestellt, dass Schulen, die auf die Nutzung seiner KI-Tools verzichten wollen, zukünftig auch den Zugang zur Google-Internetsuche verlieren werden. Diese Entscheidung zwingt Bildungseinrichtungen, eine Wahl zwischen umfassenden KI-Angeboten und der Grundfunktion der Websuche zu treffen. Die Maßnahme wirft Fragen über Autonomie und digitale Abhängigkeit im Bildungssektor auf.",
+      "schlagwoerter": [
+        "Google",
+        "KI",
+        "Schulen",
+        "Bildung",
+        "Datenschutz"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Anthropic warnt vor drastischer Selbstbeschleunigung der KI-Entwicklung",
+      "zusammenfassung": "Das KI-Forschungsunternehmen Anthropic warnt vor einem bevorstehenden Entwicklungsschub, bei dem Künstliche Intelligenz die Verbesserung ihrer Nachfolgermodelle zunehmend selbst vorantreiben wird. Diese 'Selbstbeschleunigung' könnte zu einer rapiden und unvorhersehbaren Evolution von KI-Systemen führen. Die Warnung unterstreicht die wachsende Dringlichkeit, Sicherheits- und Kontrollmechanismen für fortschrittliche KI zu entwickeln.",
+      "schlagwoerter": [
+        "KI",
+        "Künstliche Intelligenz",
+        "Entwicklung",
+        "Anthropic",
+        "KI-Sicherheit"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/Anthropic-KI-koennte-ihre-eigene-Entwicklung-bald-drastisch-beschleunigen-11509328.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "SUSE streicht jede zehnte Stelle aufgrund von Automatisierung und KI",
+      "zusammenfassung": "Der Linux-Spezialist SUSE plant einen massiven Stellenabbau, bei dem jede zehnte Position gestrichen werden soll. Als Hauptgrund nennt das Unternehmen die zunehmende Automatisierung und den Einsatz von Künstlicher Intelligenz. Diese 'schmerzhafte Entscheidung' soll SUSE zukunftssicher machen, verdeutlicht jedoch auch den Einfluss von KI auf den Arbeitsmarkt in der Tech-Branche.",
+      "schlagwoerter": [
+        "SUSE",
+        "KI",
+        "Automatisierung",
+        "Arbeitsmarkt",
+        "Tech-Branche"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/Automatisierung-und-KI-SUSE-streicht-jede-zehnte-Stelle-11508641.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Neuer KI-Chip mit MRAM-Technologie soll 98 Prozent weniger Strom verbrauchen",
+      "zusammenfassung": "Ein Toyota-Zulieferer hat einen innovativen KI-Chip entwickelt, der statt DRAM auf MRAM-Technologie setzt und dadurch bis zu 98 Prozent weniger Strom verbrauchen soll. Diese deutliche Energieeffizienz sowie eine höhere Geschwindigkeit könnten die KI-Verarbeitung in Autos erheblich verbessern. Die Entwicklung verspricht große Fortschritte für nachhaltige und leistungsfähigere KI-Anwendungen.",
+      "schlagwoerter": [
+        "KI-Chip",
+        "MRAM",
+        "Energieeffizienz",
+        "Toyota",
+        "Hardware"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.golem.de/news/mram-statt-dram-neuer-ki-chip-soll-98-prozent-weniger-strom-verbrauchen-2611-214806.html",
+      "quelle_name": "Golem.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Koppenbergcross (X2O Trofee Oudenaarde) & Canadian Cyclo-cross National Championships",
+      "zusammenfassung": "- X2O Trofee Oudenaarde, Männer: Thibau Nys (1.) gewinnt nach Kampf gegen Michael Vanthourenhout (2.), trotz zwei Stürzen und 30s Rückstand. Eli Iserbyt (3.).\n- X2O Trofee Oudenaarde, Frauen: Lucinda Brand (1.) dominiert, gefolgt von Sara Casasola (2.) und Elisabeth Schreiber (3.).\n- Canadian Cyclo-cross National Championships, Elite Männer: Tyler Clark (1.) gewinnt (zweiter Titel in Folge), Emile Perreault (2.), Alexander Woodford (3.).\n- Canadian Cyclo-cross National Championships, Elite Frauen: Sidney McGill (1.) siegt, Sarina Daigle (2.), Siobhan Kelly (3.).",
+      "schlagwoerter": [
+        "Cyclocross",
+        "Radsport",
+        "Koppenbergcross",
+        "Kanada"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.cyclingnews.com/pro-cycling/racing/x2o-trofee-oudenaarde-thibau-nys-wins-koppenbergcross-after-heated-battle-with-michael-vanthourenhout/",
+      "quelle_name": "Cyclingnews",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Gravel Burn South Africa: Beers und Laing verteidigen Titel",
+      "zusammenfassung": "- Männer Gesamtwertung: Matt Beers (1.) verteidigt Titel erfolgreich.\n- Frauen Gesamtwertung: Nele Laing (1.) führt von Start bis Ziel.\n- Letzte Etappe: Alexis Skarda (1.) und Hugo Drechou (1.) gewinnen.",
+      "schlagwoerter": [
+        "Gravel",
+        "Radsport",
+        "Gravel Burn",
+        "Südafrika"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.cyclingnews.com/pro-cycling/racing/gravel-burn-matt-beers-defends-title-as-nele-laing-led-from-start-to-finish-across-south-africas-great-karoo/",
+      "quelle_name": "Cyclingnews",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Fußball Champions League Ergebnisse",
+      "zusammenfassung": "- FC Bayern - Atlético Madrid: 1:0 (Tor: Lennart Karl 78').\n- Galatasaray Istanbul - VfB Stuttgart: 1:0 (Tor: Wilfried Zaha 35').\n- FC Barcelona - Aston Villa: 1:0 (Tor: Lamine Yamal 12').",
+      "schlagwoerter": [
+        "Fußball",
+        "Champions League",
+        "FC Bayern",
+        "VfB Stuttgart",
+        "FC Barcelona"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.sportschau.de/fussball/championsleague/karl-und-laimer-treffen-bayern-gelingen-big-points-in-madrid,spielbericht-cl-atletico-bayern-100.html",
+      "quelle_name": "Sportschau",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Tennis Paris Masters: Zverev siegt",
+      "zusammenfassung": "- 3. Runde: Alexander Zverev (Deutschland) besiegt Lorenzo Musetti (Italien) 6:4, 7:6 (7:5).",
+      "schlagwoerter": [
+        "Tennis",
+        "Paris Masters",
+        "Alexander Zverev",
+        "Lorenzo Musetti"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.kicker.de/live-zverev-startet-gegen-musetti-ins-paris-masters-1268306/artikel#omrss",
+      "quelle_name": "Kicker Fußball",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Weitere Sport-Meldungen",
+      "zusammenfassung": "- Der spanische Fußballer Jesus de Miguel (30) von CD Teneriffa ist nach einem Zusammenprall auf dem Spielfeld gestorben.\n- Tennis-Ikone Rafael Nadal wird voraussichtlich in den Vorstand von Real Madrid aufgenommen.\n- Der Eishockey-Weltverband hat die Entscheidung über eine mögliche Teilnahme Russlands an der WM in Deutschland vertagt; Finnland und Norwegen drohen im Falle einer Zulassung Russlands mit einem Boykott.",
+      "schlagwoerter": [
+        "Fußball",
+        "Tennis",
+        "Eishockey",
+        "Sportpolitik",
+        "Nadal",
+        "Jesus de Miguel"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.kicker.de/tennis-ikone-nadal-auf-dem-weg-in-real-madrids-vorstand-1268462/artikel#omrss",
+      "quelle_name": "Kicker Fußball",
+      "kategorie": "sport"
+    },
+    {
+      "titel": "Fortschritte beim Artenschutz verzeichnen Erfolge",
+      "zusammenfassung": "Es gibt erfreuliche Entwicklungen im Bereich des Artenschutzes, die zu konkreten Erfolgen bei der Bewahrung bedrohter Tier- und Pflanzenarten führen. Diese positiven Meldungen geben Anlass zur Hoffnung im globalen Kampf gegen den Biodiversitätsverlust. Die Bemühungen zeigen, dass gezielte Maßnahmen wirksam zur Erholung von Ökosystemen beitragen können.",
+      "schlagwoerter": [
+        "Artenschutz",
+        "Umwelt",
+        "Natur",
+        "Good News",
+        "Biodiversität"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://goodnews-magazin.de/fortschritte-beim-artenschutz/",
+      "quelle_name": "Good News Magazin",
+      "kategorie": "good-news"
+    }
+  ],
+  "schlagwoerter": [
+    "KI",
+    "Tech",
+    "Wirtschaft",
+    "Sport",
+    "Cybersecurity",
+    "Politik",
+    "Digitalisierung",
+    "Nachhaltigkeit"
+  ]
+}
