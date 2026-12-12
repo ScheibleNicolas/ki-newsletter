@@ -1,0 +1,139 @@
+{
+  "modus": "deep-dive",
+  "datum": "2026-12-12",
+  "titel": "GPT-6.3 Astra, neue Gemini-Modelle und Black Forest Labs' Flung: Die KI-Highlights im Überblick",
+  "storys": [
+    {
+      "titel": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+      "zusammenfassung": "Der US-Senat hat in letzter Sekunde ein Haushaltsgesetz verabschiedet, um einen Stillstand der Regierungsgeschäfte abzuwenden. Präsident Trump bestätigte, dass die Regierung vorerst weiterfinanziert bleibt.",
+      "schlagwoerter": [
+        "USA",
+        "Haushalt",
+        "Politik"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+      "zusammenfassung": "SPD-Chef Lars Klingbeil hat angekündigt, auf dem Parteitag im Januar nicht erneut für den Vorsitz zu kandidieren. Zuvor war bereits Manuela Schwesig als neue Parteichefin nominiert worden.",
+      "schlagwoerter": [
+        "SPD",
+        "Deutschland",
+        "Politik"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Statt Automontage: VW will Chips in Dresden entwickeln",
+      "zusammenfassung": "Volkswagen treibt den Wandel seines Standorts in Dresden voran und will dort ab den 2030er Jahren eigene Fahrzeugchips entwickeln. Die letzten Autos hatten die Gläserne Manufaktur bereits im Jahr 2025 verlassen.",
+      "schlagwoerter": [
+        "Volkswagen",
+        "Dresden",
+        "Halbleiter"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Introducing GPT‑6.3 Astra",
+      "zusammenfassung": "OpenAI hat sein neues Flaggschiffmodell GPT‑6.3 Astra vorgestellt, das gezielt für anspruchsvolle Aufgaben optimiert wurde. Das System soll Audio- und Videoinhalte präziser verstehen und technische Arbeiten erleichtern.",
+      "schlagwoerter": [
+        "OpenAI",
+        "KI",
+        "Modellrelease"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "quelle_name": "OpenAI Blog",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "zusammenfassung": "Google DeepMind hat die neuen Versionen Gemini 4 Live und Gemini 4 Live Translate angekündigt. Die Modelle erweitern die Möglichkeiten für Echtzeit-Interaktionen und Übersetzungen.",
+      "schlagwoerter": [
+        "Google",
+        "DeepMind",
+        "KI"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "quelle_name": "Google DeepMind Blog",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Flung: Was das Sprachmodell von Black Forest Labs anders macht",
+      "zusammenfassung": "Das deutsche KI-Unternehmen Black Forest Labs hat mit Flung sein erstes eigenes Sprachmodell veröffentlicht. Die Software geht bei der Entwicklung technisch neue Wege im Vergleich zu bisherigen Modellen.",
+      "schlagwoerter": [
+        "Black Forest Labs",
+        "KI",
+        "Sprachmodell"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://t3n.de/news/black-forest-labs-flung-sprachmodell-1777441/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+      "quelle_name": "t3n.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "OpenAI: Ein kleiner Teil der KI-Anfragen treibt den Stromverbrauch in die Höhe",
+      "zusammenfassung": "Neue Untersuchungen von OpenAI zeigen auf, dass ein Bruchteil der täglichen KI-Anfragen überproportional viel Strom und Wasser verbraucht. Die Veröffentlichung beleuchtet Details zur Effizienz und den ökologischen Auswirkungen großer Sprachmodelle.",
+      "schlagwoerter": [
+        "OpenAI",
+        "KI",
+        "Energie"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/OpenAI-Zehn-Prozent-der-KI-Anfragen-verbrauchen-mehr-als-die-Haelfte-des-Stroms-11555960.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "EU macht Weg frei für digitalen Euro",
+      "zusammenfassung": "Das Europäische Parlament und die Mitgliedstaaten haben sich auf einen gemeinsamen Rechtsrahmen für den digitalen Euro geeinigt. Die Europäische Zentralbank übernimmt die weitere Umsetzung des Projekts.",
+      "schlagwoerter": [
+        "EU",
+        "Digitaler Euro",
+        "EZB"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/EU-macht-Weg-frei-fuer-digitalen-Euro-11555512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "- Borussia Dortmund - FC Augsburg 4:2\n- Hertha BSC - SV Darmstadt 98 0:0\n- Eintracht Frankfurt - Borussia Mönchengladbach 2:2\n- Holstein Kiel - Hannover 96 3:0\n- Manchester City - FC Chelsea 3:3\n- Tabelle Fußball-Bundesliga Top 5: 1. Borussia Dortmund, 2. Hertha BSC, 3. RB Leipzig, 4. FC Bayern München, 5. Eintracht Frankfurt.",
+      "zusammenfassung": "Sport-Ergebnisse der aktuellen Spieltage.",
+      "schlagwoerter": [
+        "Sport",
+        "Ergebnisse",
+        "Fußball"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+      "quelle_name": "Sportschau",
+      "kategorie": "sport"
+    }
+  ],
+  "schlagwoerter": [
+    "Künstliche Intelligenz",
+    "Technologie",
+    "Wirtschaft",
+    "Politik"
+  ]
+}
