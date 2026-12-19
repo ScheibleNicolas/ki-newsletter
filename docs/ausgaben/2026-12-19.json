@@ -1,0 +1,180 @@
+{
+  "modus": "deep-dive",
+  "datum": "2026-12-19",
+  "titel": "Klagen gegen KI-Konzerne, OpenAIs GPT-Live-1.2 und neue Tech-Entwicklungen",
+  "storys": [
+    {
+      "titel": "US-Bundesstaaten verklagen KI-Konzerne wegen Risiken",
+      "zusammenfassung": "Mehrere US-Bundesstaaten gehen gerichtlich gegen führende KI-Entwickler vor. Sie fordern einen Stopp riskanter Technologien und strengere Sicherheitsvorgaben zum Schutz der Öffentlichkeit.",
+      "schlagwoerter": [
+        "KI",
+        "Klage",
+        "USA",
+        "Sicherheit"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "quelle_name": "BBC Technology",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "OpenAI stellt GPT-Live-1.2 mit Vollduplex-Video vor",
+      "zusammenfassung": "Das neue Modell von OpenAI bringt Echtzeit-Videofunktionen in ChatGPT und die API. Die KI kann geteilte Bildschirme oder Inhalte live sehen und gleichzeitig auf Sprache antworten.",
+      "schlagwoerter": [
+        "OpenAI",
+        "ChatGPT",
+        "KI",
+        "Video"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "quelle_name": "OpenAI Blog",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Anthropic fördert biologische KI-Forschung mit Millionen",
+      "zusammenfassung": "Anthropic hat Hunderte potenzieller Entdeckungen aus der KI-gestützten Biologieforschung veröffentlicht. Wissenschaftler können sich um Fördermittel in Höhe von bis zu 100 Millionen US-Dollar bewerben.",
+      "schlagwoerter": [
+        "Anthropic",
+        "Biologie",
+        "Forschung",
+        "KI"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "quelle_name": "BBC Technology",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Google präsentiert das neue Leichtgewicht-KI-Modell Gemini Helium",
+      "zusammenfassung": "Google hat mit Gemini Helium den direkten Nachfolger des Vormodells vorgestellt. Das neue System soll bei geringerem Token-Verbrauch deutlich stärkere Leistungen im Alltagsbetrieb liefern.",
+      "schlagwoerter": [
+        "Google",
+        "Gemini",
+        "KI",
+        "Modell"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "quelle_name": "Ars Technica",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "EU verhängt Rekordstrafe gegen TikTok wegen Suchtfaktor",
+      "zusammenfassung": "Die EU-Kommission hat wegen der hohen Suchtgefahr des Videofeeds für Jugendliche eine Milliardenstrafe gegen TikTok verhängt. Der Plattformbetreiber wird zudem zu grundlegenden Designänderungen verpflichtet.",
+      "schlagwoerter": [
+        "TikTok",
+        "EU",
+        "Strafe",
+        "Social Media"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "Bundesrat stimmt für Prüfung eines AfD-Verbotsverfahrens",
+      "zusammenfassung": "Eine deutliche Mehrheit der Bundesländer hat im Bundesrat für die Einrichtung einer Arbeitsgruppe gestimmt. Diese soll die rechtlichen Voraussetzungen und Chancen für ein Parteiverbot prüfen.",
+      "schlagwoerter": [
+        "Bundesrat",
+        "AfD",
+        "Politik",
+        "Deutschland"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "Bund steigt hälftig beim Panzerbauer KNDS ein",
+      "zusammenfassung": "Die Beteiligung des Bundes an dem Rüstungsunternehmen KNDS ist offiziell besiegelt. Deutschland und Frankreich halten künftig jeweils gleich viele Anteile an dem Hersteller unter anderem des Leopard 2.",
+      "schlagwoerter": [
+        "Rüstung",
+        "Wirtschaft",
+        "Deutschland",
+        "KNDS"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+      "quelle_name": "Tagesschau Wirtschaft",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "US-Senat stimmt für Importverbot chinesischer Autos",
+      "zusammenfassung": "Um die heimische Automobilindustrie vor starker Konkurrenz zu schützen, hat der US-Senat ein weitreichendes Importverbot für Fahrzeuge aus China auf den Weg gebracht.",
+      "schlagwoerter": [
+        "USA",
+        "China",
+        "Autos",
+        "Wirtschaft"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.heise.de/news/US-Senat-stimmt-fuer-Importverbot-chinesischer-Autos-bis-2042-11564072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "quelle_name": "Heise.de",
+      "kategorie": "ki-tech"
+    },
+    {
+      "titel": "EU und Indien unterzeichnen Freihabelsabkommen",
+      "zusammenfassung": "Nach langjährigen Verhandlungen haben die EU und Indien das Abkommen für eine der weltgrößten Freihandelszonen unterzeichnet. Deutsche Unternehmen erhoffen sich dadurch spürbar mehr Aufträge.",
+      "schlagwoerter": [
+        "EU",
+        "Indien",
+        "Freihandel",
+        "Wirtschaft"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+      "quelle_name": "Tagesschau Wirtschaft",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "US-Kongress überstimmt Trumps Veto bei Epstein-Gesetz",
+      "zusammenfassung": "Trotz des kurzfristigen Vetos von US-Präsident Donald Trump hat der Kongress das Gesetz zur Freigabe weiterer Akten im Epstein-Fall durchgesetzt. Der Schritt ebnet den Weg für kommende Veröffentlichungen.",
+      "schlagwoerter": [
+        "USA",
+        "Politik",
+        "Gesetz",
+        "Trump"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    },
+    {
+      "titel": "- Halbfinale Handball-EM Frauen: Deutschland - Ungarn 29:25\n- Finale Handball-EM Frauen: Frankreich - Norwegen (Frankreich siegt in Verlängerung nach 28:28)\n- 2. Bundesliga: FC St. Pauli - Hertha BSC (Hertha führt), Karlsruher SC - Dynamo Dresden (Dresden führt)\n- NHL: Minnesota Wild - Anaheim Ducks 10:0 (zehnter Sieg in Folge), Seattle Kraken - Pittsburgh Penguins (Penguins siegen in Overtime)\n- Gesamtwertung Handball-EM (Platzierungen aus Berichten): 1. Frankreich, 2. Deutschland, 3. Norwegen, 4. Ungarn",
+      "zusammenfassung": "Zusammenfassung aktueller Sportereignisse und Ergebnisse im Handball, Fußball und Eishockey.",
+      "schlagwoerter": [
+        "Sport",
+        "Handball",
+        "Fußball",
+        "Eishockey"
+      ],
+      "typ": "kurzmeldung",
+      "ist_breaking_news": false,
+      "quelle_url": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html",
+      "quelle_name": "Tagesschau.de",
+      "kategorie": "deutschland"
+    }
+  ],
+  "schlagwoerter": [
+    "KI",
+    "Technologie",
+    "Wirtschaft",
+    "Politik",
+    "International",
+    "Sport"
+  ]
+}

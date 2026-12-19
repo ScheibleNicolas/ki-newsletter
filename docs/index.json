@@ -1,5 +1,20 @@
 [
   {
+    "datum": "2026-12-19",
+    "titel": "Klagen gegen KI-Konzerne, OpenAIs GPT-Live-1.2 und neue Tech-Entwicklungen",
+    "modus": "deep-dive",
+    "schlagwoerter": [
+      "KI",
+      "Technologie",
+      "Wirtschaft",
+      "Politik",
+      "International",
+      "Sport"
+    ],
+    "audio_pfad": null,
+    "html_pfad": "ausgaben/2026-12-19.html"
+  },
+  {
     "datum": "2026-12-12",
     "titel": "GPT-6.3 Astra, neue Gemini-Modelle und Black Forest Labs' Flung: Die KI-Highlights im Überblick",
     "modus": "deep-dive",
