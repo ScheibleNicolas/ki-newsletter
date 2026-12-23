@@ -1,5 +1,19 @@
 [
   {
+    "datum": "2026-12-23",
+    "titel": "SpaceX-Meilenstein, KI-Sicherheitsrisiken und Teslas TAD-Zulassung in Deutschland",
+    "modus": "kurzform",
+    "schlagwoerter": [
+      "KI",
+      "Technologie",
+      "Wirtschaft",
+      "SpaceX",
+      "Regulierung"
+    ],
+    "audio_pfad": null,
+    "html_pfad": "ausgaben/2026-12-23.html"
+  },
+  {
     "datum": "2026-12-19",
     "titel": "Klagen gegen KI-Konzerne, OpenAIs GPT-Live-1.2 und neue Tech-Entwicklungen",
     "modus": "deep-dive",
